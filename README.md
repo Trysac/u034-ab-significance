@@ -1,7 +1,6 @@
 # ab-significance
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-ab-significance)](https://pypi.org/project/trysac-ab-significance/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-ab-significance)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u034-ab-significance/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u034-ab-significance/actions/workflows/ci.yml)
 
 Pure-Python significance tests for prompt or model variants: Wilson and Newcombe intervals, two-proportion z, Welch t, seeded permutation tests.
@@ -12,10 +11,12 @@ Teams choose a prompt or model because it scored a few points higher on a small 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-ab-significance
+pip install "git+https://github.com/Trysac/u034-ab-significance"
 # or
-uv add trysac-ab-significance
+uv add "git+https://github.com/Trysac/u034-ab-significance"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
