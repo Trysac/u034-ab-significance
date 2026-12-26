@@ -9,7 +9,7 @@
 - **Invalid input**: arguments are type-checked and range-checked; failures raise `InvalidInput` with a message naming the parameter and value. Samples and whole inputs are not echoed; values are bounded in length.
 - **Resource exhaustion**: samples are limited to 1,000,000 values, iterations to 1,000,000, and `iterations * (len(a) + len(b))` to 500,000,000. Counts are limited to 10**15 and magnitudes to 1e150.
 - **Non-finite values**: NaN and infinity inputs are rejected.
-- **Supply chain**: no runtime dependencies; Dependabot weekly updates; `gitleaks` in local gates and CI.
+- **Supply chain**: no runtime dependencies; `gitleaks` in local gates and CI.
 
 ### Not defended
 
